@@ -1,0 +1,119 @@
+body {
+    background-color: beige;
+}
+
+#menu {
+    background-color: #16425b;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+#menu a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+#hero {
+    background-color: #3a7ca5;
+    padding-top: 70px;
+    padding-bottom: 100px;
+}
+
+.paddingtp {
+    padding-top: 30px;
+}
+
+#sobremi {
+    background-color: #f8f8f8;
+    padding-bottom: 40px;
+}
+
+.megapadding {
+    padding-top: 500px;
+}
+
+.coming-soon-regular {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.azulito {
+    color: #3a7ca5;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+#Servicios {
+    background-color: #3a7ca5;
+    padding-top: 70px;
+    padding-bottom: 100px;
+    color: white;
+    text-decoration: none;
+}
+
+.iconogrande {
+    font-size: 40px;
+    color: white;
+}
+
+.white {
+    color: white;
+}
+
+
+#ftinfo {
+    background-color: #16425b;
+    color: white;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.border {
+    border-radius: 100px;
+}
+
+.padding_iconos {
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.paddingiz {
+    padding-left: 10px;
+}
+
+#MisTrabajos {
+    padding-bottom: 70px;
+    padding-top: 50px;
+}
+
+#Editorial {
+    background-color: #3a7ca5;
+    color: white;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+#branding {
+    background-color: #3a7ca5;
+    color: white;
+    padding-bottom: 50px;
+    padding-top: 50px;
+
+}
+
+#Motion {
+    background-color: #3a7ca5;
+    color: white;
+    padding-bottom: 70px;
+    padding-top: 50px;
+
+}
+
+.azulito2{
+    color: #81c3d7;
+}
